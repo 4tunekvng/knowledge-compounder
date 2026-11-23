@@ -1,4 +1,6 @@
-> **Moved.** This app is now part of tellar's `src/library` (https://fortuneking.dev/library), and this repository is archived (read-only). Its open issues moved with the code, and the old address forwards to the new one.
+> **Moved.** This app is now the Learn room of my site, https://fortuneking.dev/learn
+> (its code is private), and this repository is archived (read-only). Its open issues
+> moved with the code, and the old address forwards to the new one.
 
 # Knowledge Compounder
 
